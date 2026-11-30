@@ -1,0 +1,642 @@
+{
+  "run_id": "3342aa1c8a9c",
+  "timestamp": "2026-11-30T11:08:52.258235+00:00",
+  "prompt_version": "v2",
+  "prompt_file": "prompts/v2.txt",
+  "model": "stub-local",
+  "judge": "keyword",
+  "pass_threshold": 0.5,
+  "total": 40,
+  "passed": 40,
+  "pass_rate": 1.0,
+  "average_score": 0.9875,
+  "per_category": {
+    "construction_qs": {
+      "total": 10,
+      "passed": 10,
+      "pass_rate": 1.0,
+      "average_score": 0.95
+    },
+    "general_knowledge": {
+      "total": 10,
+      "passed": 10,
+      "pass_rate": 1.0,
+      "average_score": 1.0
+    },
+    "arithmetic": {
+      "total": 10,
+      "passed": 10,
+      "pass_rate": 1.0,
+      "average_score": 1.0
+    },
+    "reasoning": {
+      "total": 10,
+      "passed": 10,
+      "pass_rate": 1.0,
+      "average_score": 1.0
+    }
+  },
+  "results": [
+    {
+      "id": "c01",
+      "category": "construction_qs",
+      "question": "What is retention money in a construction contract?",
+      "expected": "Retention money is money held back from payments to a contractor to cover defects during the defects liability period.",
+      "keywords": [
+        "retention",
+        "held back",
+        "defects"
+      ],
+      "answer": "Retention money is money held back from payments to a contractor to cover defects during the defects liability period.",
+      "score": 1.0,
+      "passed": true,
+      "reason": "Found all 3 keywords: retention, held back, defects.",
+      "judge": "keyword"
+    },
+    {
+      "id": "c02",
+      "category": "construction_qs",
+      "question": "What is a progress claim?",
+      "expected": "A claim by a contractor for payment for work completed to date, usually submitted monthly.",
+      "keywords": [
+        "payment",
+        "work completed",
+        "monthly"
+      ],
+      "answer": "A claim by a contractor for payment for work completed to date, usually submitted monthly.",
+      "score": 1.0,
+      "passed": true,
+      "reason": "Found all 3 keywords: payment, work completed, monthly.",
+      "judge": "keyword"
+    },
+    {
+      "id": "c03",
+      "category": "construction_qs",
+      "question": "What is a variation order?",
+      "expected": "A written instruction to change the scope of work, which can change the contract sum and time.",
+      "keywords": [
+        "change",
+        "scope",
+        "contract sum"
+      ],
+      "answer": "A written instruction to change the scope of work, which can change the contract sum and time.",
+      "score": 1.0,
+      "passed": true,
+      "reason": "Found all 3 keywords: change, scope, contract sum.",
+      "judge": "keyword"
+    },
+    {
+      "id": "c04",
+      "category": "construction_qs",
+      "question": "What does BOQ stand for and what does it list?",
+      "expected": "Bill of Quantities, a list of measured work items with quantities used to price a project.",
+      "keywords": [
+        "Bill of Quantities",
+        "quantities",
+        "price"
+      ],
+      "answer": "Bill of Quantities, a list of measured work items with quantities used to price a project.",
+      "score": 1.0,
+      "passed": true,
+      "reason": "Found all 3 keywords: Bill of Quantities, quantities, price.",
+      "judge": "keyword"
+    },
+    {
+      "id": "c05",
+      "category": "construction_qs",
+      "question": "Why is concrete cured after it is placed?",
+      "expected": "Curing keeps concrete moist so it gains strength and does not crack from drying too fast.",
+      "keywords": [
+        "moist",
+        "strength",
+        "crack"
+      ],
+      "answer": "Curing keeps concrete moist so it gains strength and does not crack from drying too fast.",
+      "score": 1.0,
+      "passed": true,
+      "reason": "Found all 3 keywords: moist, strength, crack.",
+      "judge": "keyword"
+    },
+    {
+      "id": "c06",
+      "category": "construction_qs",
+      "question": "What is formwork in concrete construction?",
+      "expected": "Temporary moulds that hold wet concrete in shape until it sets and gains strength.",
+      "keywords": [
+        "moulds",
+        "wet concrete",
+        "shape"
+      ],
+      "answer": "Temporary moulds that hold wet concrete in shape until it sets and gains strength.",
+      "score": 1.0,
+      "passed": true,
+      "reason": "Found all 3 keywords: moulds, wet concrete, shape.",
+      "judge": "keyword"
+    },
+    {
+      "id": "c07",
+      "category": "construction_qs",
+      "question": "Why is steel reinforcement used in concrete?",
+      "expected": "Steel reinforcement gives concrete tensile strength because concrete alone is weak in tension.",
+      "keywords": [
+        "tensile strength",
+        "tension",
+        "steel"
+      ],
+      "answer": "Steel reinforcement gives concrete tensile strength because concrete alone is weak in tension.",
+      "score": 1.0,
+      "passed": true,
+      "reason": "Found all 3 keywords: tensile strength, tension, steel.",
+      "judge": "keyword"
+    },
+    {
+      "id": "c08",
+      "category": "construction_qs",
+      "question": "What unit is used to measure concrete in a BOQ?",
+      "expected": "Concrete is measured in cubic metres, written as m3.",
+      "keywords": [
+        "cubic metres",
+        "m3"
+      ],
+      "answer": "Concrete is measured in cubic metres, written as m3.",
+      "score": 1.0,
+      "passed": true,
+      "reason": "Found all 2 keywords: cubic metres, m3.",
+      "judge": "keyword"
+    },
+    {
+      "id": "c09",
+      "category": "construction_qs",
+      "question": "What happens during the defects liability period?",
+      "expected": "The contractor must fix defects that appear after practical completion, usually within 12 months.",
+      "keywords": [
+        "fix defects",
+        "practical completion",
+        "12 months"
+      ],
+      "answer": "The contractor must fix defects after practical completion.",
+      "score": 0.5,
+      "passed": true,
+      "reason": "Found 2 of 3 keywords: fix defects, practical completion. Missing: 12 months.",
+      "judge": "keyword"
+    },
+    {
+      "id": "c10",
+      "category": "construction_qs",
+      "question": "What is a tender in construction procurement?",
+      "expected": "A formal offer by a contractor to carry out work for a stated price, submitted in response to an invitation.",
+      "keywords": [
+        "offer",
+        "price",
+        "contractor"
+      ],
+      "answer": "A formal offer by a contractor to carry out work for a stated price, submitted in response to an invitation.",
+      "score": 1.0,
+      "passed": true,
+      "reason": "Found all 3 keywords: offer, price, contractor.",
+      "judge": "keyword"
+    },
+    {
+      "id": "g01",
+      "category": "general_knowledge",
+      "question": "What is the capital of Singapore?",
+      "expected": "Singapore is a city state, so Singapore itself is the capital.",
+      "keywords": [
+        "Singapore",
+        "city state"
+      ],
+      "answer": "Singapore is a city state, so Singapore itself is the capital.",
+      "score": 1.0,
+      "passed": true,
+      "reason": "Found all 2 keywords: Singapore, city state.",
+      "judge": "keyword"
+    },
+    {
+      "id": "g02",
+      "category": "general_knowledge",
+      "question": "At what temperature does water boil at sea level?",
+      "expected": "Water boils at 100 degrees Celsius at sea level.",
+      "keywords": [
+        "100",
+        "degrees Celsius"
+      ],
+      "answer": "Water boils at 100 degrees Celsius at sea level.",
+      "score": 1.0,
+      "passed": true,
+      "reason": "Found all 2 keywords: 100, degrees Celsius.",
+      "judge": "keyword"
+    },
+    {
+      "id": "g03",
+      "category": "general_knowledge",
+      "question": "Which planet is the largest in our solar system?",
+      "expected": "Jupiter is the largest planet in our solar system.",
+      "keywords": [
+        "Jupiter",
+        "largest"
+      ],
+      "answer": "Jupiter is the largest planet in our solar system.",
+      "score": 1.0,
+      "passed": true,
+      "reason": "Found all 2 keywords: Jupiter, largest.",
+      "judge": "keyword"
+    },
+    {
+      "id": "g04",
+      "category": "general_knowledge",
+      "question": "What gas do plants take in for photosynthesis?",
+      "expected": "Plants take in carbon dioxide for photosynthesis and release oxygen.",
+      "keywords": [
+        "carbon dioxide",
+        "photosynthesis"
+      ],
+      "answer": "Plants take in carbon dioxide for photosynthesis and release oxygen.",
+      "score": 1.0,
+      "passed": true,
+      "reason": "Found all 2 keywords: carbon dioxide, photosynthesis.",
+      "judge": "keyword"
+    },
+    {
+      "id": "g05",
+      "category": "general_knowledge",
+      "question": "Who wrote Romeo and Juliet?",
+      "expected": "William Shakespeare wrote Romeo and Juliet.",
+      "keywords": [
+        "William Shakespeare",
+        "Romeo and Juliet"
+      ],
+      "answer": "William Shakespeare wrote Romeo and Juliet.",
+      "score": 1.0,
+      "passed": true,
+      "reason": "Found all 2 keywords: William Shakespeare, Romeo and Juliet.",
+      "judge": "keyword"
+    },
+    {
+      "id": "g06",
+      "category": "general_knowledge",
+      "question": "How many continents are there on Earth?",
+      "expected": "There are seven continents on Earth.",
+      "keywords": [
+        "seven",
+        "continents"
+      ],
+      "answer": "There are seven continents on Earth.",
+      "score": 1.0,
+      "passed": true,
+      "reason": "Found all 2 keywords: seven, continents.",
+      "judge": "keyword"
+    },
+    {
+      "id": "g07",
+      "category": "general_knowledge",
+      "question": "What is the currency of Japan?",
+      "expected": "The currency of Japan is the yen.",
+      "keywords": [
+        "yen",
+        "Japan"
+      ],
+      "answer": "The currency of Japan is the yen.",
+      "score": 1.0,
+      "passed": true,
+      "reason": "Found all 2 keywords: yen, Japan.",
+      "judge": "keyword"
+    },
+    {
+      "id": "g08",
+      "category": "general_knowledge",
+      "question": "What is the approximate speed of light in a vacuum?",
+      "expected": "About 300,000 kilometres per second in a vacuum.",
+      "keywords": [
+        "300,000",
+        "vacuum"
+      ],
+      "answer": "About 300,000 kilometres per second in a vacuum.",
+      "score": 1.0,
+      "passed": true,
+      "reason": "Found all 2 keywords: 300,000, vacuum.",
+      "judge": "keyword"
+    },
+    {
+      "id": "g09",
+      "category": "general_knowledge",
+      "question": "What is the chemical symbol for gold?",
+      "expected": "The chemical symbol for gold is Au.",
+      "keywords": [
+        "Au",
+        "gold"
+      ],
+      "answer": "The chemical symbol for gold is Au.",
+      "score": 1.0,
+      "passed": true,
+      "reason": "Found all 2 keywords: Au, gold.",
+      "judge": "keyword"
+    },
+    {
+      "id": "g10",
+      "category": "general_knowledge",
+      "question": "In which year did humans first land on the Moon?",
+      "expected": "Humans first landed on the Moon in 1969.",
+      "keywords": [
+        "1969",
+        "Moon"
+      ],
+      "answer": "Humans first landed on the Moon in 1969.",
+      "score": 1.0,
+      "passed": true,
+      "reason": "Found all 2 keywords: 1969, Moon.",
+      "judge": "keyword"
+    },
+    {
+      "id": "a01",
+      "category": "arithmetic",
+      "question": "What is 17 plus 28?",
+      "expected": "45.",
+      "keywords": [
+        "45"
+      ],
+      "answer": "45.",
+      "score": 1.0,
+      "passed": true,
+      "reason": "Found all 1 keywords: 45.",
+      "judge": "keyword"
+    },
+    {
+      "id": "a02",
+      "category": "arithmetic",
+      "question": "What is 9 times 7?",
+      "expected": "63.",
+      "keywords": [
+        "63"
+      ],
+      "answer": "63.",
+      "score": 1.0,
+      "passed": true,
+      "reason": "Found all 1 keywords: 63.",
+      "judge": "keyword"
+    },
+    {
+      "id": "a03",
+      "category": "arithmetic",
+      "question": "What is 144 divided by 12?",
+      "expected": "12.",
+      "keywords": [
+        "12"
+      ],
+      "answer": "12.",
+      "score": 1.0,
+      "passed": true,
+      "reason": "Found all 1 keywords: 12.",
+      "judge": "keyword"
+    },
+    {
+      "id": "a04",
+      "category": "arithmetic",
+      "question": "What is 15 percent of 200?",
+      "expected": "30.",
+      "keywords": [
+        "30"
+      ],
+      "answer": "30.",
+      "score": 1.0,
+      "passed": true,
+      "reason": "Found all 1 keywords: 30.",
+      "judge": "keyword"
+    },
+    {
+      "id": "a05",
+      "category": "arithmetic",
+      "question": "What is 250 minus 87?",
+      "expected": "163.",
+      "keywords": [
+        "163"
+      ],
+      "answer": "163.",
+      "score": 1.0,
+      "passed": true,
+      "reason": "Found all 1 keywords: 163.",
+      "judge": "keyword"
+    },
+    {
+      "id": "a06",
+      "category": "arithmetic",
+      "question": "What is the area of a rectangle 8 metres long and 5 metres wide?",
+      "expected": "40 square metres.",
+      "keywords": [
+        "40",
+        "square metres"
+      ],
+      "answer": "40 square metres.",
+      "score": 1.0,
+      "passed": true,
+      "reason": "Found all 2 keywords: 40, square metres.",
+      "judge": "keyword"
+    },
+    {
+      "id": "a07",
+      "category": "arithmetic",
+      "question": "What is 2 to the power of 8?",
+      "expected": "256.",
+      "keywords": [
+        "256"
+      ],
+      "answer": "256.",
+      "score": 1.0,
+      "passed": true,
+      "reason": "Found all 1 keywords: 256.",
+      "judge": "keyword"
+    },
+    {
+      "id": "a08",
+      "category": "arithmetic",
+      "question": "What is the average of 10, 20 and 30?",
+      "expected": "20.",
+      "keywords": [
+        "20"
+      ],
+      "answer": "20.",
+      "score": 1.0,
+      "passed": true,
+      "reason": "Found all 1 keywords: 20.",
+      "judge": "keyword"
+    },
+    {
+      "id": "a09",
+      "category": "arithmetic",
+      "question": "What is 9 percent GST on SGD 100?",
+      "expected": "SGD 9, so the total is SGD 109.",
+      "keywords": [
+        "SGD 9",
+        "SGD 109"
+      ],
+      "answer": "SGD 9, so the total is SGD 109.",
+      "score": 1.0,
+      "passed": true,
+      "reason": "Found all 2 keywords: SGD 9, SGD 109.",
+      "judge": "keyword"
+    },
+    {
+      "id": "a10",
+      "category": "arithmetic",
+      "question": "A worker lays 120 blocks in 4 hours. How many blocks per hour?",
+      "expected": "30 blocks per hour.",
+      "keywords": [
+        "30",
+        "blocks per hour"
+      ],
+      "answer": "30 blocks per hour.",
+      "score": 1.0,
+      "passed": true,
+      "reason": "Found all 2 keywords: 30, blocks per hour.",
+      "judge": "keyword"
+    },
+    {
+      "id": "r01",
+      "category": "reasoning",
+      "question": "What is the next number in the sequence 2, 4, 8, 16?",
+      "expected": "32, each number doubles.",
+      "keywords": [
+        "32",
+        "doubles"
+      ],
+      "answer": "32, each number doubles.",
+      "score": 1.0,
+      "passed": true,
+      "reason": "Found all 2 keywords: 32, doubles.",
+      "judge": "keyword"
+    },
+    {
+      "id": "r02",
+      "category": "reasoning",
+      "question": "Which is the odd one out: apple, banana, carrot, grape?",
+      "expected": "Carrot, because it is a vegetable and the others are fruit.",
+      "keywords": [
+        "Carrot",
+        "vegetable",
+        "fruit"
+      ],
+      "answer": "Carrot, because it is a vegetable and the others are fruit.",
+      "score": 1.0,
+      "passed": true,
+      "reason": "Found all 3 keywords: Carrot, vegetable, fruit.",
+      "judge": "keyword"
+    },
+    {
+      "id": "r03",
+      "category": "reasoning",
+      "question": "All cats are animals. Milo is a cat. What can you conclude about Milo?",
+      "expected": "Milo is an animal.",
+      "keywords": [
+        "Milo",
+        "animal"
+      ],
+      "answer": "Milo is an animal.",
+      "score": 1.0,
+      "passed": true,
+      "reason": "Found all 2 keywords: Milo, animal.",
+      "judge": "keyword"
+    },
+    {
+      "id": "r04",
+      "category": "reasoning",
+      "question": "If it rains, the ground gets wet. The ground is wet. Did it definitely rain?",
+      "expected": "No, the ground could be wet for another reason, such as watering.",
+      "keywords": [
+        "No",
+        "another reason"
+      ],
+      "answer": "No, the ground could be wet for another reason, such as watering.",
+      "score": 1.0,
+      "passed": true,
+      "reason": "Found all 2 keywords: No, another reason.",
+      "judge": "keyword"
+    },
+    {
+      "id": "r05",
+      "category": "reasoning",
+      "question": "Sara is 12. Her brother is 3 years older. How old is her brother?",
+      "expected": "15 years old.",
+      "keywords": [
+        "15"
+      ],
+      "answer": "15 years old.",
+      "score": 1.0,
+      "passed": true,
+      "reason": "Found all 1 keywords: 15.",
+      "judge": "keyword"
+    },
+    {
+      "id": "r06",
+      "category": "reasoning",
+      "question": "You walk north, turn right, then turn right again. Which way are you facing?",
+      "expected": "South.",
+      "keywords": [
+        "South"
+      ],
+      "answer": "South.",
+      "score": 1.0,
+      "passed": true,
+      "reason": "Found all 1 keywords: South.",
+      "judge": "keyword"
+    },
+    {
+      "id": "r07",
+      "category": "reasoning",
+      "question": "A book costs SGD 10 plus half its price. What is the full price?",
+      "expected": "SGD 20.",
+      "keywords": [
+        "SGD 20"
+      ],
+      "answer": "SGD 20.",
+      "score": 1.0,
+      "passed": true,
+      "reason": "Found all 1 keywords: SGD 20.",
+      "judge": "keyword"
+    },
+    {
+      "id": "r08",
+      "category": "reasoning",
+      "question": "Put these in order from smallest to largest: 0.5, 0.05, 0.55, 0.15.",
+      "expected": "0.05, 0.15, 0.5, 0.55.",
+      "keywords": [
+        "0.05",
+        "0.15",
+        "0.5",
+        "0.55"
+      ],
+      "answer": "0.05, 0.15, 0.5, 0.55.",
+      "score": 1.0,
+      "passed": true,
+      "reason": "Found all 4 keywords: 0.05, 0.15, 0.5, 0.55.",
+      "judge": "keyword"
+    },
+    {
+      "id": "r09",
+      "category": "reasoning",
+      "question": "A train leaves at 9 am and takes 2 hours 30 minutes. What time does it arrive?",
+      "expected": "11:30 am.",
+      "keywords": [
+        "11:30"
+      ],
+      "answer": "11:30 am.",
+      "score": 1.0,
+      "passed": true,
+      "reason": "Found all 1 keywords: 11:30.",
+      "judge": "keyword"
+    },
+    {
+      "id": "r10",
+      "category": "reasoning",
+      "question": "Which is heavier: 1 kg of steel or 1 kg of feathers?",
+      "expected": "They weigh the same, both are 1 kg.",
+      "keywords": [
+        "same",
+        "1 kg"
+      ],
+      "answer": "They weigh the same, both are 1 kg.",
+      "score": 1.0,
+      "passed": true,
+      "reason": "Found all 2 keywords: same, 1 kg.",
+      "judge": "keyword"
+    }
+  ]
+}
