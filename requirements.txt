@@ -1,0 +1,2 @@
+# No runtime dependencies. The harness uses the Python standard library only.
+# The optional OpenAI-compatible client also uses only urllib from the stdlib.
